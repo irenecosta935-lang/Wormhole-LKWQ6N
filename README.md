@@ -2,6 +2,18 @@
 
 Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos, utilizando TypeScript, HTML e CSS.
 
+## Identificação
+
+- **Projeto:** Wormhole – Arena de Batalha 2.0
+- **Instituição:** Instituto Federal do Piauí (IFPI)
+- **Curso:** Análise e Desenvolvimento de Sistemas
+- **Disciplina:** Programação Orientada a Objetos
+- **Professor:** Ely
+- **Integrantes:**
+  - Irene Maria Lopes da Costa – `irenecosta935-lang`
+  - Alexandre Monteiro Rodrigues Coelho – `alexandremrc`
+  - Kaio Vinicius Oliveira dos Santos – `Kvast23`
+
 ## 🎮 Sobre o projeto
 
 Wormhole – Arena de Batalha é um jogo de combate com personagens de fantasia medieval. O jogador pode escolher personagens, formar equipes e enfrentar adversários em diferentes modos de batalha.
@@ -31,6 +43,21 @@ Wormhole – Arena de Batalha é um jogo de combate com personagens de fantasia 
 - Controle de pontos de vida.
 - Cadastro e validação de personagens.
 - Tratamento de exceções personalizadas.
+
+## Diferenciais criativos
+
+O projeto apresenta uma temática medieval de fantasia, com personagens que possuem habilidades próprias e diferentes estratégias de combate.
+
+Entre os diferenciais estão:
+
+- **Dragão como chefe de batalha:** adversário especial com maior resistência.
+- **Ataque crítico do Arqueiro:** possibilidade de causar dano adicional.
+- **Cura do Curandeiro:** recuperação dos pontos de vida de aliados.
+- **Defesa do Paladino:** habilidade especial para reduzir o dano recebido.
+- **Três modos de batalha:** Duelo, Equipes e Chefe, proporcionando diferentes experiências de combate.
+
+Essas funcionalidades ampliam as possibilidades estratégicas e tornam as batalhas mais dinâmicas.
+
 
 ## 🛠️ Tecnologias utilizadas
 
