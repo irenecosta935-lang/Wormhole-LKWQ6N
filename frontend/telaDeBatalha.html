@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wormhole - Arena de Batalha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚔️ WORMHOLE - ARENA DE BATALHA ⚔️</h1>
+    <p>Prepare-se para o combate!</p>
+</header>
+
+<main>
+    <section class="configuracao">
+        <h2>Configurar batalha</h2>
+
+        <label for="personagem1">Seu personagem:</label>
+        <select id="personagem1">
+            <option value="mago">Irene - Mago</option>
+            <option value="arqueiro">Robin - Arqueiro</option>
+            <option value="curandeiro">Merlin - Curandeiro</option>
+            <option value="paladino">Galahad - Paladino</option>
+        </select>
+
+        <label for="personagem2">Adversário:</label>
+        <select id="personagem2">
+            <option value="dragao">Dragão</option>
+            <option value="mago">Irene - Mago</option>
+            <option value="arqueiro">Robin - Arqueiro</option>
+            <option value="curandeiro">Merlin - Curandeiro</option>
+            <option value="paladino">Galahad - Paladino</option>
+        </select>
+
+        <label for="modo">Modo de batalha:</label>
+        <select id="modo">
+            <option value="duelo">Duelo</option>
+            <option value="equipes">Equipes</option>
+            <option value="chefe">Contra o Chefe</option>
+        </select>
+
+        <div id="configuracaoEquipes" hidden>
+            <h3>Segundo personagem da sua equipe</h3>
+            <select id="aliado2">
+                <option value="arqueiro">Robin - Arqueiro</option>
+                <option value="mago">Irene - Mago</option>
+                <option value="curandeiro">Merlin - Curandeiro</option>
+                <option value="paladino">Galahad - Paladino</option>
+            </select>
+
+            <h3>Segundo personagem adversário</h3>
+            <select id="adversario2">
+                <option value="paladino">Galahad - Paladino</option>
+                <option value="arqueiro">Robin - Arqueiro</option>
+                <option value="mago">Irene - Mago</option>
+                <option value="curandeiro">Merlin - Curandeiro</option>
+                <option value="dragao">Dragão</option>
+            </select>
+        </div>
+
+        <button id="iniciarBatalha">Iniciar batalha</button>
+    </section>
+
+    <section class="arena">
+        <h2>🏟️ Campo de batalha</h2>
+
+        <div class="equipes">
+            <div class="grupo">
+                <h3>Sua equipe</h3>
+                <div id="equipeJogador"></div>
+            </div>
+
+            <div class="grupo">
+                <h3>Equipe adversária</h3>
+                <div id="equipeAdversaria"></div>
+            </div>
+        </div>
+
+        <h3>⚔️ Ações de combate</h3>
+
+        <div class="acoes">
+            <button id="ataqueMagico">Ataque mágico</button>
+            <button id="ataqueFisico">Ataque físico</button>
+            <button id="ataqueFlecha">Ataque com flecha</button>
+            <button id="curar">Curar aliado</button>
+            <button id="defender">Defender</button>
+            <button id="fugir">Fugir</button>
+        </div>
+
+        <h3>📜 Resultado da batalha</h3>
+        <div id="resultado">Aguardando o início da batalha...</div>
+    </section>
+</main>
+
+<footer>
+    <p>Wormhole - Projeto de Programação Orientada a Objetos</p>
+    <p>Desenvolvido pela equipe de ADS</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

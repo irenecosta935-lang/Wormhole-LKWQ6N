@@ -1,0 +1,54 @@
+classDiagram
+    class Personagem {
+        -number _pontosVida
+        -number _danoDeAtaque
+        -string _nome
+        +getDanoDeAtaque()
+        +getNome()
+        +getPontosVida()
+        +validarAtaque()
+        +setDanoDeAtaque()
+        +setPontosVida()
+    }
+
+    class Mago {
+        #number _danoMagico
+        +danoComMagica()
+    }
+
+    class Dragao {
+        +danoComMagica()
+    }
+
+    class Arqueiro {
+        +calcularDanoCritico()
+    }
+
+    class Curandeiro {
+        +curar(aliado, quantidade)
+    }
+
+    class Paladino {
+        +receberDano(valor)
+    }
+
+    class Cadastro {
+        -Personagem[] _personagens
+        +adicionar(personagem)
+    }
+
+    class ExcessoDeDanoError
+    class JogadorDuplicadoError
+    class JogadorDerrotadoError
+    class BatalhaInvalidaError
+
+    Personagem <|-- Mago
+    Mago <|-- Dragao
+    Personagem <|-- Arqueiro
+    Personagem <|-- Curandeiro
+    Personagem <|-- Paladino
+
+    Cadastro --> Personagem
+    Personagem ..> ExcessoDeDanoError
+    Personagem ..> JogadorDerrotadoError
+    Cadastro ..> JogadorDuplicadoError

@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101b35;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+    background: #071226;
+    border-bottom: 3px solid #f4c542;
+}
+
+header h1 {
+    color: #f4c542;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.configuracao,
+.arena {
+    background: #1c2c4c;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #526789;
+}
+
+h2, h3 {
+    color: #f4c542;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #f4c542;
+    color: #101b35;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin: 8px 5px 0 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe082;
+}
+
+.equipes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.grupo {
+    flex: 1;
+    min-width: 220px;
+}
+
+.personagem {
+    background: #293e62;
+    border: 1px solid #60789d;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.personagem h4 {
+    margin-top: 0;
+    color: #f4c542;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#resultado {
+    background: #071226;
+    border-left: 4px solid #f4c542;
+    padding: 18px;
+    border-radius: 6px;
+    min-height: 55px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #cbd5e1;
+    background: #071226;
+}
+
+[hidden] {
+    display: none !important;
+}
