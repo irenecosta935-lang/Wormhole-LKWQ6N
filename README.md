@@ -59,10 +59,10 @@ O projeto utiliza:
 
 O projeto possui um diagrama de classes UML que representa a estrutura das classes, seus atributos, métodos e relacionamentos, incluindo herança e associação.
 
-O diagrama está disponível na pasta `documentacao`:
+Os arquivos estão disponíveis na pasta `documentacao`:
 
-- `diagrama-classes.png` – versão em imagem.
-- `diagrama-classes.mmd` – arquivo editável do diagrama.
+- `mermaid-diagram-2026-12-05-160414.png` – versão em imagem.
+- `mermaid-diagram-2026-12-05-160416.mmd` – arquivo editável do diagrama.
 
 ## 📁 Organização do projeto
 
@@ -78,10 +78,15 @@ Wormhole LKWQ6N/
 │   ├── telaDeBatalha.html
 │   ├── script.js
 │   └── style.css
-├── dist/
+├── documentacao/
+│   ├── mermaid-diagram-2026-12-05-160414.png
+│   └── mermaid-diagram-2026-12-05-160416.mmd
+├── .gitignore
+├── README.md
 ├── package.json
-├── vite.config.js
-└── tsconfig.json
+├── package-lock.json
+├── tsconfig.json
+└── vite.config.js
 ```
 
 ## ▶️ Como executar o projeto
@@ -98,17 +103,15 @@ npm install
 npm run dev
 ```
 
-### 3. Abrir no navegador
-
 Acesse o endereço apresentado no terminal e abra a página `telaDeBatalha.html`.
 
-### 4. Gerar a versão de produção
+### 3. Gerar a versão de produção
 
 ```bash
 npm run build
 ```
 
-### 5. Visualizar a versão de produção
+### 4. Visualizar a versão de produção
 
 ```bash
 npm run preview
@@ -124,9 +127,9 @@ O projeto possui cinco testes automatizados para verificar:
 4. Defesa do Paladino.
 5. Cadastro de personagens duplicados.
 
-Todos os cinco testes foram executados e aprovados.
+Os cinco testes foram executados e aprovados.
 
-Para executar:
+Para executar os testes:
 
 ```bash
 cd backend
@@ -134,29 +137,48 @@ tsc personagem.ts cadastro.ts excecoes.ts testes.ts
 node testes.js
 ```
 
-## 👥 Equipe
+## 👥 Equipe e contribuições
 
-**Integrantes:**
-- [Nome do integrante 1]
-- [Nome do integrante 2]
-- [Nome do integrante 3]
+**Irene Maria Lopes da Costa**
+- Desenvolvimento principal do projeto em TypeScript.
+- Implementação das classes, herança, encapsulamento e polimorfismo.
+- Desenvolvimento das regras e dos modos de batalha.
+- Construção da interface web.
+- Implementação e execução dos testes.
+- Elaboração da documentação e do diagrama UML.
+- Configuração e integração do projeto com Git e GitHub.
+
+**Kaio Vinicius Oliveira dos Santos**
+- Participação no planejamento inicial do projeto.
+- Discussão da proposta e das funcionalidades da Arena de Batalha.
+- Participação nas definições iniciais das regras do jogo.
+
+**Alexandre Monteiro Rodrigues Coelho**
+- Participação no planejamento inicial do projeto.
+- Discussão da proposta e das funcionalidades da Arena de Batalha.
+- Participação nas definições iniciais das regras do jogo.
 
 ## 🤖 Utilização de Inteligência Artificial
 
-A inteligência artificial foi utilizada como ferramenta de apoio durante o desenvolvimento, principalmente para:
+Durante o desenvolvimento, Irene Maria Lopes da Costa utilizou o ChatGPT como ferramenta de apoio ao aprendizado, à pesquisa e à resolução de dúvidas.
 
-- Esclarecimento de dúvidas sobre TypeScript e Programação Orientada a Objetos.
-- Orientação na identificação e correção de erros.
-- Apoio na organização e validação dos testes.
-- Orientação na integração entre backend e frontend.
+A inteligência artificial não foi utilizada para solicitar a elaboração do trabalho completo ou simplesmente copiar códigos prontos. Seu uso ocorreu de forma orientada, buscando compreender os conceitos, desenvolver soluções próprias e corrigir problemas encontrados durante a implementação.
 
-As implementações foram realizadas, executadas e verificadas pela equipe.
+**Exemplo 1 — Apoio ao aprendizado**
+
+Utilização do ChatGPT para esclarecer dúvidas sobre Programação Orientada a Objetos em TypeScript, especialmente encapsulamento, herança, polimorfismo, getters, setters e sobrescrita de métodos. As explicações foram utilizadas para compreender os conceitos e aplicá-los gradualmente no projeto.
+
+**Exemplo 2 — Apoio à resolução de problemas**
+
+Utilização do ChatGPT para receber orientações sobre erros de programação, entender mensagens do compilador, revisar trechos de código, estruturar testes e integrar o backend com o frontend. As alterações foram realizadas, executadas e verificadas durante o desenvolvimento.
+
+**Compromisso com a autoria:** a ferramenta foi utilizada como apoio, sem substituir o processo de aprendizagem e desenvolvimento. As decisões de implementação, alterações no código, execução dos testes e validação das funcionalidades foram conduzidas por Irene Maria Lopes da Costa.
 
 ## 🚀 Publicação
 
-**Repositório GitHub:** [Inserir link do repositório]
+**Repositório GitHub:** https://github.com/irenecosta935-lang/Wormhole-LKWQ6N
 
-**Aplicação publicada:** [Inserir link da aplicação]
+**Aplicação publicada:** em processo de configuração.
 
 ---
 
