@@ -136,33 +136,73 @@ cd backend
 tsc personagem.ts cadastro.ts excecoes.ts testes.ts
 node testes.js
 ```
-
-## 👥 Equipe e contribuições
-
-**Irene Maria Lopes da Costa**
-- Desenvolvimento principal do projeto em TypeScript.
-- Implementação das classes, herança, encapsulamento e polimorfismo.
-- Desenvolvimento das regras e dos modos de batalha.
-- Construção da interface web.
-- Implementação e execução dos testes.
-- Elaboração da documentação e do diagrama UML.
-- Configuração e integração do projeto com Git e GitHub.
-
-**Kaio Vinicius Oliveira dos Santos**
-- Participação no planejamento inicial do projeto.
-- Discussão da proposta e das funcionalidades da Arena de Batalha.
-- Participação nas definições iniciais das regras do jogo.
-
-**Alexandre Monteiro Rodrigues Coelho**
-- Participação no planejamento inicial do projeto.
-- Discussão da proposta e das funcionalidades da Arena de Batalha.
-- Participação nas definições iniciais das regras do jogo.
-
 ## 🤖 Utilização de Inteligência Artificial
 
-Durante o desenvolvimento, Irene Maria Lopes da Costa utilizou o ChatGPT como ferramenta de apoio ao aprendizado, à pesquisa e à resolução de dúvidas.
+A equipe utilizou o ChatGPT como ferramenta de apoio durante o desenvolvimento, revisão e validação do projeto. As sugestões foram analisadas, testadas e ajustadas conforme as necessidades da aplicação.
 
-A inteligência artificial não foi utilizada para solicitar a elaboração do trabalho completo ou simplesmente copiar códigos prontos. Seu uso ocorreu de forma orientada, buscando compreender os conceitos, desenvolver soluções próprias e corrigir problemas encontrados durante a implementação.
+### Irene Maria Lopes da Costa
+
+**Exemplo 1 – Implementação de POO**
+
+- **Prompt:** "Analise esta hierarquia de classes em TypeScript e me oriente na aplicação de herança, encapsulamento, polimorfismo e sobrescrita de métodos."
+- **Resultado e validação:** Orientações utilizadas na organização das classes e na aplicação dos conceitos de POO. As alterações foram compiladas e testadas.
+
+**Exemplo 2 – Exceções e testes**
+
+- **Prompt:** "Ajude a identificar erros no tratamento de exceções e a criar cenários de testes para as regras de batalha."
+- **Resultado e validação:** Orientações utilizadas na correção das exceções e na elaboração dos testes, com validação por execução.
+
+### Alexandre Monteiro Rodrigues Coelho
+
+**Exemplo 1 – Revisão das funcionalidades**
+
+- **Prompt:** "Analise as funcionalidades de um jogo de batalha em TypeScript e identifique possíveis problemas nas regras de combate."
+- **Resultado e validação:** Sugestões utilizadas como apoio à revisão das funcionalidades e conferidas durante a validação da aplicação.
+
+**Exemplo 2 – Validação da aplicação**
+
+- **Prompt:** "Sugira cenários para verificar se as funcionalidades de um jogo de batalha estão funcionando corretamente."
+- **Resultado e validação:** Cenários utilizados como referência para a revisão e validação do comportamento da aplicação.
+
+### Kaio Vinicius Oliveira dos Santos
+
+**Exemplo 1 – Revisão da interface**
+
+- **Prompt:** "Analise uma interface web de jogo de batalha e sugira melhorias na organização e na experiência de utilização."
+- **Resultado e validação:** Sugestões utilizadas como referência na revisão da interface e verificadas na aplicação.
+
+**Exemplo 2 – Validação dos modos de batalha**
+
+- **Prompt:** "Quais cenários devem ser verificados para validar os diferentes modos de batalha de um jogo?"
+- **Resultado e validação:** Sugestões utilizadas como apoio à revisão dos modos de batalha e à conferência dos resultados apresentados.
+
+
+###👥 Contribuições da equipe
+### Irene Maria Lopes da Costa
+GitHub: [@irenecosta935-lang](https://github.com/irenecosta935-lang)
+
+Responsável pelo desenvolvimento técnico principal do projeto, incluindo:
+- Arquitetura e implementação das classes.
+- Aplicação dos conceitos de encapsulamento, herança, polimorfismo e sobrescrita.
+- Desenvolvimento dos personagens, habilidades e modos de batalha.
+- Implementação da interface web.
+- Tratamento de exceções e implementação dos testes.
+- Integração entre backend e frontend.
+- Documentação e publicação da aplicação no GitHub Pages.
+
+### Alexandre Monteiro Rodrigues Coelho
+GitHub: [@alexandremrc](https://github.com/alexandremrc)
+
+- Colaboração na revisão das funcionalidades implementadas.
+- Participação na validação dos resultados e do comportamento da aplicação.
+- Identificação de possíveis melhorias.
+
+### Kaio Vinicius Oliveira dos Santos
+GitHub: [@Kvast23](https://github.com/Kvast23)
+
+- Colaboração na revisão das funcionalidades implementadas.
+- Participação na validação dos resultados e do comportamento da aplicação.
+- Identificação de possíveis melhorias.tos, desenvolver soluções próprias e corrigir problemas encontrados durante a implementação.
 
 **Exemplo 1 — Apoio ao aprendizado**
 
@@ -173,6 +213,40 @@ Utilização do ChatGPT para esclarecer dúvidas sobre Programação Orientada a
 Utilização do ChatGPT para receber orientações sobre erros de programação, entender mensagens do compilador, revisar trechos de código, estruturar testes e integrar o backend com o frontend. As alterações foram realizadas, executadas e verificadas durante o desenvolvimento.
 
 **Compromisso com a autoria:** a ferramenta foi utilizada como apoio, sem substituir o processo de aprendizagem e desenvolvimento. As decisões de implementação, alterações no código, execução dos testes e validação das funcionalidades foram conduzidas por Irene Maria Lopes da Costa.
+
+## 🤖 Utilização de Inteligência Artificial
+
+A equipe utilizou o ChatGPT como ferramenta de apoio durante o desenvolvimento, revisão e validação do projeto. As sugestões foram analisadas, testadas e ajustadas conforme as necessidades da aplicação.
+
+### Irene Maria Lopes da Costa
+
+**Exemplo 1 – Implementação de POO**
+- **Prompt:** "Analise esta hierarquia de classes em TypeScript e me oriente na aplicação de herança, encapsulamento, polimorfismo e sobrescrita de métodos."
+- **Resultado e validação:** Orientações utilizadas na organização das classes e na aplicação dos conceitos de POO. As alterações foram compiladas e testadas.
+
+**Exemplo 2 – Exceções e testes**
+- **Prompt:** "Ajude a identificar erros no tratamento de exceções e a criar cenários de testes para as regras de batalha."
+- **Resultado e validação:** Orientações utilizadas na correção das exceções e na elaboração dos testes, com validação por execução.
+
+### Alexandre Monteiro Rodrigues Coelho
+
+**Exemplo 1 – Revisão das funcionalidades**
+- **Prompt:** "Analise as funcionalidades de um jogo de batalha em TypeScript e identifique possíveis problemas nas regras de combate."
+- **Resultado e validação:** Sugestões utilizadas como apoio à revisão das funcionalidades e conferidas durante a validação da aplicação.
+
+**Exemplo 2 – Validação da aplicação**
+- **Prompt:** "Sugira cenários para verificar se as funcionalidades de um jogo de batalha estão funcionando corretamente."
+- **Resultado e validação:** Cenários utilizados como referência para a revisão e validação do comportamento da aplicação.
+
+### Kaio Vinicius Oliveira dos Santos
+
+**Exemplo 1 – Revisão da interface**
+- **Prompt:** "Analise uma interface web de jogo de batalha e sugira melhorias na organização e na experiência de utilização."
+- **Resultado e validação:** Sugestões utilizadas como referência na revisão da interface e verificadas na aplicação.
+
+**Exemplo 2 – Validação dos modos de batalha**
+- **Prompt:** "Quais cenários devem ser verificados para validar os diferentes modos de batalha de um jogo?"
+- **Resultado e validação:** Sugestões utilizadas como apoio à revisão dos modos de batalha e à conferência dos resultados apresentados.
 
 ## 🚀 Publicação
 
