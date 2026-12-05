@@ -136,38 +136,26 @@ cd backend
 tsc personagem.ts cadastro.ts excecoes.ts testes.ts
 node testes.js
 ```
-
 ## 👥 Contribuições da equipe
 
-### Irene Maria Lopes da Costa
-
-GitHub: [@irenecosta935-lang](https://github.com/irenecosta935-lang)
-
-Responsável pelo desenvolvimento técnico principal do projeto, incluindo:
-
-- Arquitetura e implementação das classes.
-- Aplicação dos conceitos de encapsulamento, herança, polimorfismo e sobrescrita.
+**Irene Maria Lopes da Costa – `irenecosta935-lang`**
+- Responsável pelo desenvolvimento técnico do projeto.
+- Implementação das classes, herança, polimorfismo e encapsulamento.
 - Desenvolvimento dos personagens, habilidades e modos de batalha.
-- Implementação da interface web.
-- Tratamento de exceções e implementação dos testes.
-- Integração entre backend e frontend.
-- Documentação e publicação da aplicação no GitHub Pages.
+- Implementação das exceções e dos testes automatizados.
+- Desenvolvimento da interface web e integração entre backend e frontend.
+- Documentação, configuração do GitHub e publicação da aplicação.
+- Realizou os commits registrados no histórico do repositório.
 
-### Alexandre Monteiro Rodrigues Coelho
+**Alexandre Monteiro Rodrigues Coelho – `alexandremrc`**
+- Integrante da equipe.
+- Participação em revisões e validações do projeto, conforme as atividades efetivamente realizadas.
 
-GitHub: [@alexandremrc](https://github.com/alexandremrc)
+**Kaio Vinicius Oliveira dos Santos – `Kvast23`**
+- Integrante da equipe.
+- Participação em revisões e validações do projeto, conforme as atividades efetivamente realizadas.
 
-- Colaboração na revisão das funcionalidades implementadas.
-- Participação na validação dos resultados e do comportamento da aplicação.
-- Identificação de possíveis melhorias.
-
-### Kaio Vinicius Oliveira dos Santos
-
-GitHub: [@Kvast23](https://github.com/Kvast23)
-
-- Colaboração na revisão das funcionalidades implementadas.
-- Participação na validação dos resultados e do comportamento da aplicação.
-- Identificação de possíveis melhorias.
+**Observação:** O histórico do GitHub registra os commits técnicos realizados por Irene Maria Lopes da Costa. A autoria das alterações foi mantida conforme o histórico real do repositório.
 
 ## 🤖 Utilização de Inteligência Artificial
 
