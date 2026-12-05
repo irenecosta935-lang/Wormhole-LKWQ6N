@@ -178,8 +178,12 @@ Utilização do ChatGPT para receber orientações sobre erros de programação,
 
 **Repositório GitHub:** https://github.com/irenecosta935-lang/Wormhole-LKWQ6N
 
-**Aplicação publicada:** em processo de configuração.
+**Aplicação publicada:** https://irenecosta935-lang.github.io/Wormhole-LKWQ6N/telaDeBatalha.html
+
+O projeto foi publicado utilizando o GitHub Pages, com integração e automação de implantação por meio do GitHub Actions.
 
 ---
+
+Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
 
 Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos.
